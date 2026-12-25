@@ -1,3 +1,4 @@
+<p align="center"><img src="Astro-Banner.gif" width="100%" alt="Astro Project"></p>
 <h1 align="center">✦ ASTRO PROJECT ✦</h1>
 <p align="center">
   <b>Software · Utilities · Open Source</b><br>
